@@ -1,0 +1,17 @@
+# Core LLM & quantization stack
+transformers>=4.51.0
+accelerate>=1.0.0
+bitsandbytes>=0.45.0
+datasets
+
+# Data processing & metrics
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# Bonus extensions (API inference & retrieval-based few-shot for Level 2)
+google-genai
+sentence-transformers

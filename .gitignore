@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & Environment
+.env
+*.key
+secrets.json
+
+# Local data & experiment artifacts (stored on shared Google Drive)
+data/
+runs/
+exports/
+*.jsonl
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
